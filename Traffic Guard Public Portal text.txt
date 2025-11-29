@@ -1,0 +1,22 @@
+Traffic Guard Public Portal
+
+
+npm install cross-env --save-dev
+npm install
+npm run dev
+
+Usertype: Public user/Admin
+user:-
+User visible Live map and Report Incident
+
+Admin:-
+admin login
+username:admin@traffic.gov
+password:admin123
+
+Add Risk Data
+Reports
+user management
+settings
+Logout 
+
